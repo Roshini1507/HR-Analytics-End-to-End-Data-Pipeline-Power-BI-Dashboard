@@ -1,0 +1,19 @@
+Data Quality Report
+Generated: 2025-10-08T16:33:10.795512
+
+1) Missing values per column:
+ - Name: 0
+ - Emp_ID: 0
+ - Gender: 0
+ - Education_Qualification: 0
+ - Date_of_Join: 0
+ - Job_Title: 0
+ - Salary: 0
+ - Age: 161
+ - Leave_Balance: 0
+ - TenureYears: 0
+
+2) Duplicate ID checks:
+ - Emp_ID: 0 duplicates
+
+3) Salary outliers for column Salary: 0 records
